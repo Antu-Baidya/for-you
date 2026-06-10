@@ -1,0 +1,21 @@
+@media screen and (min-width: 425px) and (max-width: 765px) {
+  body {
+    margin: 0;
+    padding-right: 10px;
+    background-color: rgb(251, 234, 234);
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+  }
+  .you {
+    list-style: none;
+    text-shadow: 1px 2px 3px;
+  }
+  #you {
+    text-decoration: none;
+  }
+  .flower_div {
+  }
+}
